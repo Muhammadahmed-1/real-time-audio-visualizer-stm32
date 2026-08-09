@@ -2,6 +2,8 @@
 # Real-Time Audio Visualizer STM32
 
 A real-time embedded audio visualizer built on the STM32 Nucleo, featuring live time-domain and frequency-domain analysis of microphone input, displayed on an OLED screen with keypad-driven mode switching.
+<img width="1488" height="690" alt="image" src="https://github.com/user-attachments/assets/1d1598df-dde1-43c3-904c-a2d8381adad1" />
+
 
 ![Status](https://img.shields.io/badge/status-complete-brightgreen) ![Platform](https://img.shields.io/badge/platform-STM32-blue)
 
